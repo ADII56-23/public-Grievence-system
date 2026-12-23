@@ -1,0 +1,209 @@
+[
+  {
+    "_id": "cmp_bmc_01",
+    "complaintId": "OD-BMC-2026-9281",
+    "title": "Overflowing Garbage Bin & Waste Accumulation",
+    "description": "Solid waste container at Saheed Nagar vegetable market has been overflowing for 3 days causing foul stench and stray animal nuisance.",
+    "category": "Garbage & Waste Disposal",
+    "department": "Bhubaneswar Municipal Corporation (BMC)",
+    "priority": "High",
+    "status": "In Progress",
+    "location": {
+      "address": "Daily Market Square, Saheed Nagar",
+      "ward": "Ward 28",
+      "city": "Bhubaneswar",
+      "pincode": "751007",
+      "coordinates": {
+        "lat": 20.2915,
+        "lng": 85.8456
+      }
+    },
+    "citizen": {
+      "id": "usr_citizen_01",
+      "name": "Aditya Kumar",
+      "email": "citizen@civicflow.gov.in",
+      "phone": "+91 98765 43210"
+    },
+    "assignedOfficer": {
+      "id": "usr_officer_bmc_01",
+      "name": "Rajesh Kumar Das",
+      "designation": "Executive Engineer",
+      "department": "Bhubaneswar Municipal Corporation (BMC)",
+      "contact": "+91 94370 12345"
+    },
+    "aiClassification": {
+      "category": "Garbage & Waste Disposal",
+      "department": "Bhubaneswar Municipal Corporation (BMC)",
+      "urgency": "High",
+      "confidence": 0.96,
+      "reasoning": "Detected municipal waste accumulation in market zone requiring immediate sanitation clearance"
+    },
+    "statusHistory": [
+      {
+        "status": "Registered",
+        "timestamp": "2026-11-08T09:15:00.000Z",
+        "updatedBy": "Aditya Kumar (Citizen)",
+        "role": "citizen",
+        "comment": "Citizen submitted waste report with photos"
+      },
+      {
+        "status": "Assigned",
+        "timestamp": "2026-11-08T10:30:00.000Z",
+        "updatedBy": "Rajesh Kumar Das (BMC)",
+        "role": "authority",
+        "comment": "Assigned to Ward 28 sanitation rapid action squad"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-11-09T08:00:00.000Z",
+        "updatedBy": "Rajesh Kumar Das (BMC)",
+        "role": "authority",
+        "comment": "Compactor truck deployed to site for clearance"
+      }
+    ],
+    "estimatedCompletion": "12 Nov 2026",
+    "createdAt": "2026-11-08T09:15:00.000Z",
+    "timeline": [
+      {
+        "stage": 1,
+        "title": "Grievance Registered",
+        "subtitle": "8 Nov 2026, 02:45 pm",
+        "desc": "Complaint submitted online and dispatched directly to Bhubaneswar Municipal Corporation (BMC).",
+        "date": "8 Nov 2026, 02:45 pm",
+        "status": "completed"
+      },
+      {
+        "stage": 2,
+        "title": "Assigned to Department",
+        "subtitle": "Rajesh Kumar Das",
+        "desc": "Forwarded to Rajesh Kumar Das (Bhubaneswar Municipal Corporation (BMC)).",
+        "date": "Assigned",
+        "status": "completed"
+      },
+      {
+        "stage": 3,
+        "title": "On-Site Inspection",
+        "subtitle": "Inspection Active",
+        "desc": "Field team deployed and on-site redressal inspection in progress.",
+        "date": "Active",
+        "status": "in_progress"
+      },
+      {
+        "stage": 4,
+        "title": "Final Redressal",
+        "subtitle": "Est. 12 Nov 2026",
+        "desc": "Resolution confirmation.",
+        "date": "12 Nov 2026",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "_id": "cmp_wat_01",
+    "complaintId": "OD-WAT-2026-7843",
+    "title": "Drinking Water Pipeline Leakage & Low Pressure",
+    "description": "Main underground drinking water distribution pipe ruptured near Niladri Vihar Sector 2, wasting potable water and flooding the access road.",
+    "category": "Drinking Water Supply",
+    "department": "Water Corporation of Odisha (WATCO)",
+    "priority": "Critical",
+    "status": "Resolved",
+    "location": {
+      "address": "Plot 312, Sector 2, Niladri Vihar",
+      "ward": "Ward 14",
+      "city": "Bhubaneswar",
+      "pincode": "751021",
+      "coordinates": {
+        "lat": 20.3245,
+        "lng": 85.8172
+      }
+    },
+    "citizen": {
+      "id": "usr_citizen_01",
+      "name": "Aditya Kumar",
+      "email": "citizen@civicflow.gov.in",
+      "phone": "+91 98765 43210"
+    },
+    "assignedOfficer": {
+      "id": "usr_officer_wat_01",
+      "name": "Suresh Chandra Mohanty",
+      "designation": "Assistant Executive Engineer",
+      "department": "Water Corporation of Odisha (WATCO)",
+      "contact": "+91 94371 88990"
+    },
+    "aiClassification": {
+      "category": "Drinking Water Supply",
+      "department": "Water Corporation of Odisha (WATCO)",
+      "urgency": "Critical",
+      "confidence": 0.98,
+      "reasoning": "Potable water pipeline rupture detected, prioritized as critical utility emergency"
+    },
+    "statusHistory": [
+      {
+        "status": "Registered",
+        "timestamp": "2026-11-06T08:00:00.000Z",
+        "updatedBy": "Aditya Kumar",
+        "role": "citizen",
+        "comment": "Emergency water rupture reported"
+      },
+      {
+        "status": "Assigned",
+        "timestamp": "2026-11-06T08:45:00.000Z",
+        "updatedBy": "WATCO Control Room",
+        "role": "authority",
+        "comment": "Emergency plumbing unit dispatched"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-11-06T11:00:00.000Z",
+        "updatedBy": "Suresh Chandra Mohanty (WATCO)",
+        "role": "authority",
+        "comment": "Pipe excavation and sleeve replacement under way"
+      },
+      {
+        "status": "Resolved",
+        "timestamp": "2026-11-07T15:30:00.000Z",
+        "updatedBy": "Suresh Chandra Mohanty (WATCO)",
+        "role": "authority",
+        "comment": "Leak patched, pressure restored, road surface compacted"
+      }
+    ],
+    "resolutionNotes": "Replaced 4-inch ductile iron elbow collar and restored full normal water pressure.",
+    "resolvedAt": "2026-11-07T15:30:00.000Z",
+    "estimatedCompletion": "07 Nov 2026",
+    "createdAt": "2026-11-06T08:00:00.000Z",
+    "timeline": [
+      {
+        "stage": 1,
+        "title": "Grievance Registered",
+        "subtitle": "6 Nov 2026, 01:30 pm",
+        "desc": "Complaint submitted online and dispatched directly to Water Corporation of Odisha (WATCO).",
+        "date": "6 Nov 2026, 01:30 pm",
+        "status": "completed"
+      },
+      {
+        "stage": 2,
+        "title": "Assigned to Department",
+        "subtitle": "Suresh Chandra Mohanty",
+        "desc": "Forwarded to Suresh Chandra Mohanty (Water Corporation of Odisha (WATCO)).",
+        "date": "Assigned",
+        "status": "completed"
+      },
+      {
+        "stage": 3,
+        "title": "On-Site Inspection",
+        "subtitle": "Inspection Active",
+        "desc": "Field team deployed and on-site redressal inspection in progress.",
+        "date": "Active",
+        "status": "completed"
+      },
+      {
+        "stage": 4,
+        "title": "Final Redressal",
+        "subtitle": "Resolved",
+        "desc": "Grievance resolved, verified, and closed.",
+        "date": "Resolved",
+        "status": "completed"
+      }
+    ]
+  }
+]

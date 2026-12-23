@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "fb_01",
+    "complaintId": "OD-WAT-2026-7843",
+    "citizenId": "usr_citizen_01",
+    "citizenName": "Aditya Kumar",
+    "citizenEmail": "citizen@civicflow.gov.in",
+    "department": "Water Corporation of Odisha (WATCO)",
+    "rating": 5,
+    "comment": "The repair crew arrived within 2 hours of posting this grievance and fixed the leaking main line before evening. Very impressed by the prompt response!",
+    "resolutionSatisfaction": "Very Satisfied",
+    "speedSatisfaction": "Fast",
+    "officerPoliteness": "Helpful",
+    "acknowledgedByOfficer": true,
+    "officerName": "Suresh Chandra Mohanty",
+    "officerDesignation": "Assistant Executive Engineer",
+    "officerRemark": "Thank you for alerting us promptly. Public vigilance helps us conserve precious drinking water.",
+    "createdAt": "2026-11-07T18:00:00.000Z"
+  },
+  {
+    "_id": "fb_02",
+    "complaintId": "OD-BMC-2026-9281",
+    "citizenId": "usr_citizen_01",
+    "citizenName": "Aditya Kumar",
+    "citizenEmail": "citizen@civicflow.gov.in",
+    "department": "Bhubaneswar Municipal Corporation (BMC)",
+    "rating": 4,
+    "comment": "Sanitation workers inspected the area today. Looking forward to complete removal of accumulated waste.",
+    "resolutionSatisfaction": "Satisfied",
+    "speedSatisfaction": "Fast",
+    "officerPoliteness": "Helpful",
+    "acknowledgedByOfficer": false,
+    "createdAt": "2026-11-09T14:30:00.000Z"
+  }
+]

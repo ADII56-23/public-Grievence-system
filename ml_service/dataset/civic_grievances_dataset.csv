@@ -1,0 +1,84 @@
+text,category,department,priority,sla_hours
+"Broken street light near lane 4 making the road completely dark at night",Electricity & Street Lights,Electricity Board,Medium,48
+"Overhead electric wire hanging dangerously low near vegetable market",Electricity & Street Lights,Electricity Board,Critical,4
+"Transformer sparking and emitting smoke in residential colony",Electricity & Street Lights,Electricity Board,Critical,2
+"Frequent voltage fluctuation burning domestic appliances in Block B",Electricity & Street Lights,Electricity Board,High,24
+"Non-functional streetlights on main highway for the last 5 days",Electricity & Street Lights,Electricity Board,Medium,48
+"Electricity meter burnt after short circuit in meter room",Electricity & Street Lights,Electricity Board,High,12
+"Loose electric cable lying on wet pavement posing electrocution hazard",Electricity & Street Lights,Electricity Board,Critical,2
+"Streetlight pole tilted and about to collapse on passing vehicles",Electricity & Street Lights,Electricity Board,Critical,4
+"Unscheduled power outage lasting over 10 hours without notice",Electricity & Street Lights,Electricity Board,High,12
+"Fallen electric pole blocking society main entrance road",Electricity & Street Lights,Electricity Board,Critical,4
+"Electricity wire sparking against tree branches in heavy wind",Electricity & Street Lights,Electricity Board,High,8
+"Bijli ka taar toota hua hai raste par current aa sakta hai",Electricity & Street Lights,Electricity Board,Critical,2
+"Street light band padi hai pure mohalle me andhera hai",Electricity & Street Lights,Electricity Board,Medium,48
+"Bijli ka meter kharab ho gaya hai reading nahi dikha raha",Electricity & Street Lights,Electricity Board,Medium,48
+"Bijli ke khambe me current aa raha hai bachhe khelte hai wahan",Electricity & Street Lights,Electricity Board,Critical,2
+"Main drinking water pipeline burst flooding the highway road",Water Supply & Drainage,Water Corporation,Critical,6
+"Contaminated muddy water flowing from municipal taps for 3 days",Water Supply & Drainage,Water Corporation,High,24
+"No water supply in sector 9 for past 48 hours residents facing crisis",Water Supply & Drainage,Water Corporation,High,12
+"Sewage line overflowing into residential apartments lane",Water Supply & Drainage,Water Corporation,High,24
+"Drainage channel blocked causing stagnant foul smelling water",Water Supply & Drainage,Water Corporation,Medium,48
+"Drinking water pipe leaking continuously wasting thousands of liters",Water Supply & Drainage,Water Corporation,Medium,36
+"Low water pressure unable to fill ground floor water tanks",Water Supply & Drainage,Water Corporation,Low,72
+"Foul smell and sewer contamination in municipal drinking tap line",Water Supply & Drainage,Water Corporation,Critical,12
+"Open manhole cover on footpath dangerous for pedestrians",Water Supply & Drainage,Water Corporation,Critical,4
+"Drain overflowing after light rain entering inside shops",Water Supply & Drainage,Water Corporation,High,24
+"Pani ki pipeline phat gayi hai sadak par pani beh raha hai",Water Supply & Drainage,Water Corporation,Critical,6
+"Ganda aur badbudar paani aa raha hai nal se peene layak nahi hai",Water Supply & Drainage,Water Corporation,High,12
+"Nali ka paani overflow ho gaya hai raste par dher lag gaya hai",Water Supply & Drainage,Water Corporation,High,24
+"Pani nahi aa raha do din se tanki khali padi hai",Water Supply & Drainage,Water Corporation,High,12
+"Nali jam ho gayi hai kida aur machhar paida ho rahe hai",Water Supply & Drainage,Water Corporation,Medium,48
+"Garbage not collected for over a week causing severe foul smell",Sanitation & Garbage,Municipal Corporation,High,24
+"Overflowing community dustbin spilling waste onto pedestrian pathway",Sanitation & Garbage,Municipal Corporation,Medium,36
+"Dead stray animal carcass lying unattended on market road",Sanitation & Garbage,Municipal Corporation,High,8
+"Commercial market waste piled up on street corner blocking shops",Sanitation & Garbage,Municipal Corporation,Medium,24
+"Sanitation workers dumping swept dry leaves and burning them openly",Sanitation & Garbage,Municipal Corporation,Medium,24
+"Bio-medical waste dumped illegally in public open plot",Sanitation & Garbage,Municipal Corporation,Critical,12
+"Plastic waste and glass bottles scattered across public playground",Sanitation & Garbage,Municipal Corporation,Low,72
+"Stagnant garbage heap attracting flies and disease vectors near school",Sanitation & Garbage,Municipal Corporation,High,24
+"Public dustbin broken and trash scattered everywhere by dogs",Sanitation & Garbage,Municipal Corporation,Medium,48
+"Kachra uthane wali gaadi ek hafte se nahi aayi hai",Sanitation & Garbage,Municipal Corporation,High,24
+"Mohalle me kachre ka dher laga hai bahut badbu aa rahi hai",Sanitation & Garbage,Municipal Corporation,High,24
+"Mara hua kutta pada hai raste par bimari fail rahi hai",Sanitation & Garbage,Municipal Corporation,High,8
+"Kuda daan tuta hua hai kachra sadak par bikhar gaya hai",Sanitation & Garbage,Municipal Corporation,Medium,48
+"Gali me safai nahi hui hai do hafte se naliyan bhari hai",Sanitation & Garbage,Municipal Corporation,High,24
+"Deep pothole on flyover approach causing two wheeler accidents",Roads & Potholes,Public Works Department,Critical,12
+"Caved in road section near school boundary wall needs immediate patchwork",Roads & Potholes,Public Works Department,Critical,8
+"Multiple large potholes on colony link road damaging vehicles",Roads & Potholes,Public Works Department,Medium,72
+"Road resurfacing bitumen peeled off within one month of construction",Roads & Potholes,Public Works Department,Low,96
+"Missing storm water drain grate on main bus route road",Roads & Potholes,Public Works Department,Critical,6
+"Unfinished road construction debris left unattended blocking traffic",Roads & Potholes,Public Works Department,Medium,48
+"Road divider broken and loose bricks scattered on fast lane",Roads & Potholes,Public Works Department,High,24
+"Speed breaker constructed illegally without municipal permission",Roads & Potholes,Public Works Department,Low,96
+"Sadak par bada gaddha ho gaya hai bike wale gir rahe hai",Roads & Potholes,Public Works Department,Critical,12
+"Sadak toot gayi hai pura pathar nikal gaya hai chalna mushkil hai",Roads & Potholes,Public Works Department,Medium,72
+"Flyover ke upar rasta dhas gaya hai turant repair chahiye",Roads & Potholes,Public Works Department,Critical,6
+"Construction ka malba sadak par phek diya hai rasta band hai",Roads & Potholes,Public Works Department,Medium,48
+"Traffic signal at busy crossroad blinking red causing massive jam",Traffic & Signal Issues,Traffic Police,High,8
+"Traffic light completely blacked out at accident prone junction",Traffic & Signal Issues,Traffic Police,Critical,4
+"Unauthorized commercial parking blocking emergency ambulance lane",Traffic & Signal Issues,Traffic Police,High,4
+"Missing zebra crossing and pedestrian signage near blind school",Traffic & Signal Issues,Traffic Police,Medium,72
+"Heavy commercial trucks entering no-entry zone during school hours",Traffic & Signal Issues,Traffic Police,High,8
+"Chauraha par traffic light kharab hai bhayankar jam lag raha hai",Traffic & Signal Issues,Traffic Police,High,8
+"Signal band ho gaya hai kabhi bhi bada accident ho sakta hai",Traffic & Signal Issues,Traffic Police,Critical,4
+"Gadiyan galat side se aa rahi hai traffic police koi nahi hai",Traffic & Signal Issues,Traffic Police,Medium,12
+"Factory emitting black toxic chemical smoke at midnight in residential area",Noise & Pollution,Pollution Control Board,Critical,12
+"Loud music and DJ blasting beyond 10 PM near hospital zone",Noise & Pollution,Pollution Control Board,High,4
+"Construction site operating heavy diesel generators without acoustic enclosure",Noise & Pollution,Pollution Control Board,Medium,24
+"Chemical effluents being discharged directly into open rainwater canal",Noise & Pollution,Pollution Control Board,Critical,8
+"Karkhane se jehrila dhuan nikal raha hai saas lene me takleef hai",Noise & Pollution,Pollution Control Board,Critical,8
+"Hospital ke pass raat me tez awaz me DJ baj raha hai",Noise & Pollution,Pollution Control Board,High,4
+"Pack of aggressive stray dogs chasing pedestrians and two-wheelers",Stray Animals,Animal Welfare Board,High,12
+"Rabid dog roaming near children primary school campus",Stray Animals,Animal Welfare Board,Critical,4
+"Stray cattle sitting on unlit highway causing night accidents",Stray Animals,Animal Welfare Board,High,12
+"Injured stray cow bleeding on roadside needs veterinary ambulance",Stray Animals,Animal Welfare Board,High,6
+"Gali ke kutte logon ko kaat rahe hai do bachhe hospital gaye hai",Stray Animals,Animal Welfare Board,Critical,4
+"Aawara gaay sadak par baithi hai raat me gaadi takra sakti hai",Stray Animals,Animal Welfare Board,High,12
+"Public park walking track tiles broken and dangerous for senior citizens",Parks & Public Spaces,Urban Development Authority,Low,96
+"Children playground swings and slide broken with sharp rusted metal edges",Parks & Public Spaces,Urban Development Authority,Medium,48
+"Park boundary wall collapsed allowing encroachment and anti-social activities",Parks & Public Spaces,Urban Development Authority,Medium,72
+"Illegal commercial construction encroaching on municipal walkway",Illegal Construction,Town Planning Authority,High,48
+"Encroachment on public road by private shop extension",Illegal Construction,Town Planning Authority,Medium,72
+"Unauthorized multi-storey building being erected without safety setbacks",Illegal Construction,Town Planning Authority,High,48
+
